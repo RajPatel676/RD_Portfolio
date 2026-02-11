@@ -6,6 +6,8 @@ import Navigation from "./navigation/Navigation";
 import { useScrollLock } from "@/hooks/useScrollLock";
 import IntroContext from "@/context/IntroContext";
 
+import CustomCursor from "@/components/ui/CustomCursor";
+
 export default function ClientLayout({ children }: { children: React.ReactNode }) {
     const [introFinished, setIntroFinished] = useState(false);
 
@@ -14,6 +16,7 @@ export default function ClientLayout({ children }: { children: React.ReactNode }
 
     return (
         <IntroContext.Provider value={{ introFinished, setIntroFinished }}>
+            <CustomCursor />
             {!introFinished && (
                 <IntroAnimation onComplete={() => setIntroFinished(true)} />
             )}
