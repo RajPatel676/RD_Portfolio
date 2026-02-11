@@ -12,8 +12,8 @@ export default function CustomCursor() {
         if (!cursor) return;
 
         // Use quickTo for performant follow
-        const xTo = gsap.quickTo(cursor, "x", { duration: 0.4, ease: "power3.out" });
-        const yTo = gsap.quickTo(cursor, "y", { duration: 0.4, ease: "power3.out" });
+        const xTo = gsap.quickTo(cursor, "x", { duration: 0.5, ease: "power3.out" });
+        const yTo = gsap.quickTo(cursor, "y", { duration: 0.5, ease: "power3.out" });
 
         // Center the cursor
         gsap.set(cursor, {
@@ -34,7 +34,7 @@ export default function CustomCursor() {
                 scale: 1.5,
                 rotation: "+=360", // Rotate 360 degrees
                 duration: 0.6,
-                ease: "power3.out"
+                ease: "expo.out"
             });
         };
         const hoverEnd = () => {

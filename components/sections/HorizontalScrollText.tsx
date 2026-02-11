@@ -41,8 +41,8 @@ export default function HorizontalScrollText() {
         // Usually "Horizontal Transfer" means list scrolls until end.
 
         const updateScroll = () => {
-            // Scroll enough so the entire content exits the screen to the left
-            const scrollAmount = wrapper.scrollWidth;
+            // Scroll until the end of the content aligns with the viewport edge
+            const scrollAmount = wrapper.scrollWidth - window.innerWidth;
             return scrollAmount > 0 ? scrollAmount : 0;
         };
 

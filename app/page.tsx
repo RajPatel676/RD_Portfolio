@@ -8,8 +8,8 @@ export default function Home() {
   return (
     <main className="relative w-full">
       <Hero />
-      <HorizontalScrollText />
       <Work />
+      <HorizontalScrollText />
       <About />
       <Contact />
     </main>
